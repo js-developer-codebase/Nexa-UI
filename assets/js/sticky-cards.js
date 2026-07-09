@@ -1,16 +1,4 @@
-/* ============================================================
-   Sticky cards — Slideshow-style 3D scroll-pinned stack
-   Adapted from Slideshow-brandappart-sticky-cards/script.js
-   No Lenis dependency: Orisa's ScrollSmoother already drives
-   smooth scroll and feeds ScrollTrigger.
-   Selector hook: .sec-4-home-15__cards (parent) > .sec-4-home-15__card (children)
 
-   Tweaks vs the original demo:
-   - The LAST card does not fly away; it stays centered at scale 1
-     so the section never reveals an empty viewport before the pin ends.
-   - Pin duration is sized to the number of transitions (n-1), not the
-     total card count, so we do not buy extra blank scroll-time.
-   ============================================================ */
 (function () {
     'use strict';
 

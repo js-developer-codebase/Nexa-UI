@@ -1,18 +1,4 @@
 @charset "UTF-8";
-/*-----------------------------------------------------------------------------------
-
-    Template Name: Orisa - Creative Portfolio Agency HTML Template
-    Author: AliThemes
-    Support: https://alithemes.ticksy.com/
-    Description: Orisa - Creative Portfolio Agency HTML Template
-    Version: 1.0.0
-
-
-
-**********************************************/
-/*----------------------------------------*/
-/*  1.1 Default
-/*----------------------------------------*/
 @import url('https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,100..1000&display=swap"');
 /* beautify ignore:start */
 .back-to-top-wrapper, a,
@@ -9500,9 +9486,6 @@ input.footer-15__form-input:focus {
   transition: all 0.9s ease;
 }
 
-/*----------------------------------------*/
-/*  sec-1-home-4 (Orisa AI Solutions Hero)
-/*----------------------------------------*/
 .sec-1-home-4-wrap {
   padding-top: 140px;
 }
@@ -12762,9 +12745,6 @@ input.footer-15__form-input:focus {
   }
 }
 
-/*----------------------------------------*/
-/*  sec-2-home-5 - Why Orisa 3 columns
-/*----------------------------------------*/
 .sec-2-home-5__grid {
   align-items: stretch;
 }
@@ -22298,7 +22278,6 @@ input.footer-15__form-input:focus {
     height: 11px;
   }
 }
-/* Home 13 / Section 1 — Hero (Orisa® Architecture) */
 .sec-1-home-13 {
   background-color: var(--at-neutral-50);
   padding: 160px 32px 32px;
@@ -24952,7 +24931,6 @@ input.footer-15__form-input:focus {
     font-size: 16px;
   }
 }
-/* Home 13 / Section 8 — The Orisa Distinction */
 .sec-8-home-13 {
   background-color: var(--at-neutral-50);
   padding: 120px 96px;
@@ -31655,8 +31633,7 @@ input.footer-15__form-input:focus {
   height: 100%;
 }
 .slideshow {
-  /* Cinema — wrapper-level palette (only when no other variant active).
-     Uses Orisa's themed CSS vars so colors invert with the dark-mode toggle. */
+
 }
 .slideshow:not(.is-split):not(.is-stack):not(.is-horizontal) {
   background-color: var(--at-neutral-50);

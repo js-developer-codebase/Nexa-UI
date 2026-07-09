@@ -407,7 +407,7 @@
             if (!preview) {
                 preview = document.createElement('div');
                 preview.className = 'card-award-preview card-award-hover-preview';
-                preview.innerHTML = '<img src="" alt="orisa">';
+                preview.innerHTML = '<img src="" alt="">';
                 document.body.appendChild(preview);
             }
             const img = preview.querySelector('img');
@@ -467,7 +467,7 @@
                     card.querySelector('.card-award-title')?.textContent?.trim() ||
                     card.querySelector('.sec-6-home-9__name')?.textContent?.trim() ||
                     card.querySelector('.sec-5-home-14__row-title')?.textContent?.trim() ||
-                    'orisa';
+                    'Nexa';
                 const opts = getRotateOptions(card);
 
                 if (opts.isReversed) {
@@ -3554,7 +3554,6 @@
     }
 
     ////////////////////////////////////////////////////
-    // 61. Home 15 sec-1 — title-meta width follows the visible width of "Orisa Agency Portfolio"
     function initSec1Home15TitleMeta() {
         var titles = document.querySelectorAll('.sec-1-home-15__title');
         if (!titles.length) return;

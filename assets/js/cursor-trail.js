@@ -1,7 +1,4 @@
-/*!
- * Cursor trail (scoped) for Orisa sections
- * Inspired by cursor-image-trail-js demo logic (adapted for non-module builds)
- */
+
 (function () {
   "use strict";
 
